@@ -1,4 +1,17 @@
 {
-  "channels": [],
+  "channels": [
+    {
+      "name": "Public TV",
+      "channel_id": "UCN3Zjx1L9SQK48cRE7PK5Pw"
+    },
+    {
+      "name": "Republic World",
+      "channel_id": "UChIuMQsOdbrc4Evj_raoDZA"
+    },
+    {
+      "name": "Times of India",
+      "channel_id": "UCIeLTNeX4wGAu6kyEx75ojA"
+    }
+  ],
   "videos": []
 }

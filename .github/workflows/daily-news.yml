@@ -36,5 +36,5 @@ jobs:
           GOOGLE_TTS_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_TTS_SERVICE_ACCOUNT_JSON }}
           YOUTUBE_OAUTH_TOKEN_JSON: ${{ secrets.YOUTUBE_OAUTH_TOKEN_JSON }}
           YOUTUBE_PRIVACY_STATUS: ${{ vars.YOUTUBE_PRIVACY_STATUS || 'private' }}
-          TARGET_LANGUAGES: ${{ vars.TARGET_LANGUAGES || 'en-US,hi-IN' }}
+          TARGET_LANGUAGES: ${{ vars.TARGET_LANGUAGES || 'en-US' }}
         run: python dr_news.py
